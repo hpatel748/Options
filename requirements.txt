@@ -1,0 +1,11 @@
+pandas
+pyarrow
+yfinance
+requests
+tqdm
+numpy
+scipy
+torch
+scikit-learn
+transformers
+matplotlib
